@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TV_3_1</string>
+    <string name="TextCompany1">MADVENTURE</string>
+    <string name="TextCompany2">Rediscover the world</string>
+    <string name="SignIn">Sign in</string>
+    <string name="Email">Email</string>
+    <string name="Password">Password</string>
+    <string name="guessing">My quests</string>
+    <string name="details">Детали</string>
+    <string name="Search">Поиск</string>
+    <string name="SearchFilms">Поиск фильмов...</string>
+    <string name="Back">Назад</string>
+    <string name="Title">Название фильма</string>
+    <string name="Opis">Описание фильма</string>
+    <string name="Genre">Жанр:</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
